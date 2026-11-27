@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Professional Card Design</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef2f7;
+    padding: 40px;
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.card {
+    width: 300px;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 22px;
+}
+
+.card-content h2 {
+    color: #243b55;
+    margin-bottom: 12px;
+    font-size: 22px;
+}
+
+.card-content p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.card-content button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.card-content button:hover {
+    background: #1e40af;
+}
+
+@media print {
+    body {
+        background: white;
+        padding: 15px;
+    }
+
+    .card {
+        box-shadow: none;
+        border: 1px solid #ddd;
+    }
+
+    .card:hover {
+        transform: none;
+    }
+
+    button {
+        display: none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card-container">
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600"
+             alt="Web Development">
+
+        <div class="card-content">
+            <h2>Web Development</h2>
+            <p>
+                Learn modern HTML, CSS and JavaScript
+                to create beautiful and responsive websites.
+            </p>
+            <button>Read More</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600"
+             alt="Technology">
+
+        <div class="card-content">
+            <h2>Technology</h2>
+            <p>
+                Explore innovative technologies and
+                discover new digital possibilities.
+            </p>
+            <button>Read More</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600"
+             alt="Business">
+
+        <div class="card-content">
+            <h2>Business</h2>
+            <p>
+                Discover business strategies, digital
+                marketing and entrepreneurship skills.
+            </p>
+            <button>Read More</button>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
